@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "title": "WILDIN \u2014 Black & White",
+      "category": "Music Artwork \u2022 Photo manipulation \u2022 Typography",
+      "description": "Black and white music artwork concept.",
+      "image": "assets/images/wildin-black-white.jpeg"
+    },
+    {
+      "title": "WILDIN \u2014 Color Treatment",
+      "category": "Music Artwork \u2022 Color grading \u2022 Typography",
+      "description": "Color treatment for the WILDIN artwork.",
+      "image": "assets/images/wildin-color.jpeg"
+    },
+    {
+      "title": "Trust The Process",
+      "category": "Apparel Graphic \u2022 Illustration \u2022 Typography",
+      "description": "Bold apparel graphic concept.",
+      "image": "assets/images/trust-the-process.jpeg"
+    },
+    {
+      "title": "Believe In God",
+      "category": "Apparel Graphic \u2022 Photo treatment \u2022 Typography",
+      "description": "Apparel graphic concept built around a strong statement.",
+      "image": "assets/images/believe-in-god.jpeg"
+    },
+    {
+      "title": "Taste By Ama \u2014 Concept 01",
+      "category": "Brand Identity \u2022 Logo design \u2022 Food brand",
+      "description": "Logo concept for Taste By Ama.",
+      "image": "assets/images/taste-by-ama-1.jpeg"
+    },
+    {
+      "title": "Taste By Ama \u2014 Concept 02",
+      "category": "Brand Identity \u2022 Logo design \u2022 Typography",
+      "description": "Alternative logo direction for Taste By Ama.",
+      "image": "assets/images/taste-by-ama-2.jpeg"
+    }
+  ]
+}

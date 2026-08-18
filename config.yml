@@ -1,0 +1,36 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "assets/images"
+public_folder: "/assets/images"
+collections:
+  - name: "pages"
+    label: "Site Content"
+    files:
+      - label: "Home & Contact"
+        name: "home"
+        file: "content/home.json"
+        fields:
+          - {label: "Designer Name", name: "name", widget: "string"}
+          - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+          - {label: "Headline", name: "headline", widget: "string"}
+          - {label: "Intro", name: "intro", widget: "text"}
+          - {label: "Bio", name: "bio", widget: "text"}
+          - {label: "Email", name: "email", widget: "string"}
+          - {label: "Instagram Username", name: "instagram", widget: "string"}
+          - {label: "WhatsApp Number", name: "whatsapp", widget: "string"}
+  - name: "portfolio"
+    label: "Portfolio"
+    files:
+      - label: "Projects"
+        name: "projects"
+        file: "content/projects.json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            fields:
+              - {label: "Project Title", name: "title", widget: "string"}
+              - {label: "Category", name: "category", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Image", name: "image", widget: "image"}
